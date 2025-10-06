@@ -1,0 +1,9 @@
+{
+    "recommendations": [
+        "github.copilot-chat",
+        "github.copilot",
+        "vadimcn.vscode-lldb",
+        "ms-vscode-remote.remote-containers",
+        "rust-lang.rust-analyzer"
+    ]
+}
